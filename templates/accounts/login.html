@@ -1,0 +1,115 @@
+<!doctype html>
+<html class="no-js" lang="zxx">
+<head>
+    {% load static %}
+        <meta charset="utf-8">
+        <meta http-equiv="x-ua-compatible" content="ie=edge">
+        <title>login & Register - Stepmeps</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+ 
+        <!-- Place favicon.ico in the root directory -->
+        <link rel="shortcut icon" href="images/logo/favicon.png" type="image/x-icon">
+
+        <!-- All css here -->
+        <link rel="stylesheet" href="{% static 'css/bootstrap.min.css' %}">
+        <link rel="stylesheet" href="{% static 'css/all.min.css' %}">
+        <link rel="stylesheet" href="{% static 'css/animate.css' %}">
+        <link rel="stylesheet" href="{% static 'css/meanmenu.css' %}">
+        <link rel="stylesheet" href="{% static 'css/jquery.fancybox.min.css' %}">
+        <link rel="stylesheet" href="{% static 'css/nice-select.css' %}">
+        <link rel="stylesheet" href="{% static 'css/slick.css' %}">
+        <link rel="stylesheet" href="{% static 'css/jquery-ui.css' %}">
+        <link rel="stylesheet" href="{% static 'css/icomoon.css' %}">
+        <link rel="stylesheet" href="{% static 'css/font-futuraPT.css' %}">
+        <link rel="stylesheet" href="{% static 'css/default.css' %}">
+        <link rel="stylesheet" href="{% static 'css/main.css' %}">
+        <link rel="stylesheet" href="{% static 'css/responsive.css' %}">
+    </head>
+    <body>
+        <!--[if lte IE 9]>
+            <p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="https://browsehappy.com/">upgrade your browser</a> to improve your experience and security.</p>
+        <![endif]-->
+
+        <!--  ====== preloader start =============================================  -->
+        <div id="loading">
+            <div id="loading-center">
+                <div id="loading-center-absolute">
+                    <div class="object" id="object_one"></div>
+                    <div class="object" id="object_two"></div>
+                    <div class="object" id="object_three"></div>
+                </div>
+            </div>
+        </div>
+        <!--  preloader-end -->
+
+            <!-- ====== login-register-area-start=============================================== --> 
+            <div class="login-register-area mb-45">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12">
+                            <!-- login Area Strat-->
+                            <section class="login-area pt-100 pb-55">
+                                <div class="container">
+                                    <div class="row justify-content-center">
+                                        <div class="col-lg-8">
+                                            <div class="basic-login">
+                                                <h3 class="text-center mb-60">Login</h3>
+                                                {% if messages %}
+                                                {% for message in messages %}
+                                                <h3 class="text-center mb-60">{{message}}</h3>
+                                                {% endfor %}
+                                                {% endif %}
+                
+                                                <form action="#" method="post">
+                                                    {% csrf_token %}
+                                                    <label for="username">Email Address <span>**</span></label>
+                                                    <input id="username" type="username" name="username" placeholder="Enter username..." />
+                                                    <label for="pass">Password <span>**</span></label>
+                                                    <input id="password" type="password" name="password" placeholder="Enter password..." />
+                                                    <div class="login-action mb-20 fix">
+                                                        <span class="log-rem f-left">
+                                                            <input id="remember" type="checkbox" />
+                                                            <label for="remember">Remember me!</label>
+                                                        </span>
+                                                        <span class="forgot-login f-right">
+                                                            <a href="#">Lost your password?</a>
+                                                        </span>
+                                                    </div>
+                                                    <button class="bt-btn theme-btn-2 w-100" type="submit">Login Now</button>
+                                                    <div class="or-divide"><span>or</span></div>
+                                                    <button class="bt-btn bt-btn-black w-100">Register Now</button>
+                                                </form>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </section>
+                            <!-- login Area End-->
+                        </div><!-- /col -->
+                    </div><!-- /row -->
+                </div><!-- /container -->
+            </div>
+            <!-- login-register-area-end -->
+
+        </main>
+
+        <!-- All js here -->
+  
+        <!-- All js here -->
+        <script data-cfasync="false" src="{% static '../../../cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js' %}"></script><script src="{% static 'js/vendor/modernizr-3.5.0.min.js' %}"></script>
+        <script src="{% static 'js/vendor/jquery-3.6.0.min.js' %}"></script>
+        <script src="{% static 'js/popper.min.js' %}"></script>
+        <script src="{% static 'js/bootstrap.min.js' %}"></script>
+        <script src="{% static 'js/jquery.inputarrow.js' %}"></script>
+        <script src="{% static 'js/jquery.nice-select.min.js' %}"></script>
+        <script src="{% static 'js/jquery.elevateZoom-3.0.8.min.js' %}"></script>
+        <script src="{% static 'js/wow.min.js' %}"></script>
+        <script src="{% static 'js/jquery.fancybox.min.js' %}"></script>
+        <script src="{% static 'js/slick.min.js' %}"></script>
+        <script src="{% static 'js/jquery.meanmenu.min.js' %}"></script>
+        <script src="{% static 'js/plugins.js' %}"></script>
+        <script src="{% static 'js/countdown.min.js' %}"></script>
+        <script src="{% static 'js/main.js' %}"></script>
+    </body>
+</html>

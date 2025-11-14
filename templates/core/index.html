@@ -1,0 +1,1563 @@
+<!doctype html>
+<html class="no-js" lang="zxx">
+<head>
+    {% load static %}
+        <meta charset="utf-8">
+        <meta http-equiv="x-ua-compatible" content="ie=edge">
+        <title>Stepmeds - Leading Pharmaceutical Supplier</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+ 
+        <!-- Place favicon.ico in the root directory -->
+        <link rel="shortcut icon" href="images/logo/favicon.png" type="image/x-icon">
+
+        <!-- All css here -->
+        <link rel="stylesheet" href="{% static 'css/bootstrap.min.css' %}">
+        <link rel="stylesheet" href="{% static 'css/all.min.css' %}">
+        <link rel="stylesheet" href="{% static 'css/animate.css' %}">
+        <link rel="stylesheet" href="{% static 'css/meanmenu.css' %}">
+        <link rel="stylesheet" href="{% static 'css/jquery.fancybox.min.css' %}">
+        <link rel="stylesheet" href="{% static 'css/slick.css' %}">
+        <link rel="stylesheet" href="{% static 'css/icomoon.css' %}">
+        <link rel="stylesheet" href="{% static 'css/font-futuraPT.css' %}">
+        <link rel="stylesheet" href="{% static 'css/default.css' %}">
+        <link rel="stylesheet" href="{% static 'css/main.css' %}">
+        <!-- <link rel="stylesheet" href="css/main.css"> -->
+        <link rel="stylesheet" href="{% static 'css/responsive.css' %}">
+    </head>
+    <body>
+        <!--[if lte IE 9]>
+            <p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="https://browsehappy.com/">upgrade your browser</a> to improve your experience and security.</p>
+        <![endif]-->
+
+        <!--  ====== preloader start =============================================  -->
+        <div id="loading" class=" home1">
+            <div id="loading-center">
+                <div id="loading-center-absolute">
+                    <div class="object" id="object_one"></div>
+                    <div class="object" id="object_two"></div>
+                    <div class="object" id="object_three"></div>
+                </div>
+            </div>
+        </div>
+        <!--  preloader-end -->
+
+        <!--  ====== header-area-start=======================================  -->
+        <header class="d-none d-lg-block">
+            <div class="header-area header-area1">
+                <div class="header extra-padding-55">
+                    <div class="container-fluid">
+                        <div class="row align-items-center">
+                            <div class="col-xxl-1 col-xl-1 col-xl-1  col-lg-2  col-md-2  col-sm-12 col-12 pr-md-0">
+                                <div class="logo-area">
+                                    <div class="logo white-bg z-index1 position-relative">
+                                        <a href="index-2.html" class="d-block" data-toggle="tooltip" data-selector="true" data-placement="bottom" title="stepmeds">
+                                            <img src="{% static 'images/logo/logo.png' %}" alt="stepmeds">
+                                        </a>
+                                    </div><!-- /logo -->
+                                    <ul class="h-shop position-relative pl-30 d-inline-block d-md-none float-end text-right">
+                                        <li class="position-relative">
+                                            <ul class="header-cart-wrapper d-flex align-items-center">
+                                                <li class="header-shopping-cart position-relative mr-15">
+                                                    <span class="" data-toggle="tooltip" data-selector="true" data-placement="bottom" title="Add to cart"><span class="icon-shopping-bag"></span></span>
+                                                    <span class="s-count position-absolute theme-bg text-white text-center">0</span>
+                                                </li>
+                                                <li class="cart-content">
+                                                    <div class="my-cart">
+                                                        <span class="d-block">My cart</span>
+                                                    </div>
+                                                    <div class="cart-item cursor-pinter d-flex align-items-center">
+                                                        <span class="font600">0 item - $0 <span class="icon-chevron-down" ></span></span>
+                                                    </div>
+                                                </li>
+                                            </ul><!-- /header-cart-wrapper -->
+                                            
+                                            <div class="header-shopping-cart-details border-t-gray1 mt-1 position-absolute bg-white border-gray pl-30 pr-30 pt-35 pb-60">
+                                            <div class="h-shop-cart-contetn pt-20 over-x-hidden over-y-scroll">
+                                                <h5 class="mb-30 font500  position-relative hvr2">Your Cart</h5>
+                                                <p>No products in the cart.</p>
+                                            </div>
+                                            <div class="d-sm-flex justify-content-between">
+                                                <a data-animation="fadeInUp" data-delay="1.7s" href="#" class="web-btn mt-25 d-inline-block text-uppercase white theme-bg position-relative over-hidden pl-30 pr-30 ptb-12 line-height-1 font12">view cart</a>
+                                                <a data-animation="fadeInUp" data-delay="1.7s" href="#" class="web-btn mt-25 d-inline-block text-uppercase white theme-bg position-relative over-hidden pl-30 pr-30 ptb-12 line-height-1 font12">checkout</a>
+                                            </div>
+                                            </div><!-- /header-shopping-cart -->
+                                        </li>
+                                    </ul><!-- /h-shop -->
+                                </div>
+                            </div><!-- /col -->
+                            <div class="col-xxl-11 col-xl-11  col-lg-10  col-md-10 col-sm-12 col-12 pl-md-0">
+                                <div class="header-right-area pl-90">
+                                    <div class="header-top position-relative ptb-17 over-y-hidden">
+                                        <div class="row">
+                                            <div class="col-xxl-8 col-xl-7  col-lg-7  col-md-3  col-sm-12 col-12 pr-0">
+                                                <div class="header-search position-relative mr-1 d-lg-inline-block" data-toggle="tooltip" data-selector="true" data-placement="bottom" title="Search">
+                                                    <div class="search-form">
+                                                      <div class="d-none  d-lg-inline-block width100">
+                                                            <input type="text" placeholder="Search Anything You Want" class="border-0 pl-45 width100 gray-bg4">
+                                                            <span class="position-absolute"><span class="icon-search"></span></span>
+                                                      </div>
+                                                        <ul class="h-top-left gray-bg4 position-absolute dark-l-gray-border1 pr-1">
+                                                            <li>
+                                                                <div class="currency-area d-none d-md-block pl-25">
+                                                                    <ul>
+                                                                        <li class="position-relative transition-3">
+                                                                            <a href="#" class="currency d-inline-block text-capitalize">All Categories 
+                                                                                
+                                                                            </a>
+                                                                            <ul class="show-currency box-shadow-gray position-absolute pl-25 pt-22 pb-22 right0 z-index1 bg-white">
+                                                                                <li class="pb-6">
+                                                                                    <a href="#" class="text-capitalize">Accessories</a>
+                                                                                </li>
+                                                                                <li class="pb-6">
+                                                                                    <a href="#" class="text-capitalize">Devices</a>
+                                                                                </li>
+                                                                                <li class="pb-6">
+                                                                                    <a href="#" class="text-capitalize">Diagnostic tests</a>
+                                                                                </li>
+                                                                                <li class="pb-6">
+                                                                                    <a href="#" class="text-capitalize">Electrosurgery</a>
+                                                                                </li>
+                                                                                <li class="pb-6">
+                                                                                    <a href="#" class="text-capitalize">Care products</a>
+                                                                                </li>
+                                                                                <li class="pb-6">
+                                                                                    <a href="#" class="text-capitalize">Biopsy tools</a>
+                                                                                </li>
+                                                                            </ul>
+                                                                        </li>
+                                                                    </ul>
+                                                                </div><!-- /currency-area -->
+                                                            </li>
+                                                        </ul><!-- /h-top-left -->
+                                                    </div>
+                                                </div><!-- /header-search -->
+                                                <div class="float-right d-none d-lg-inline-block">
+                                                    <a href="#" class="web-btn header-btn theme-border1 d-inline-block text-capitalize white theme-bg position-relative over-hidden pl-35 pr-35 ptb-12">Search</a>
+                                                </div>
+                                            </div><!-- /col -->
+                                            {% if user.is_authenticated %}
+                                            <div class="col-xxl-4 col-xl-5  col-lg-5  col-md-9  col-sm-0 col-0  pl-0 d-flex  align-items-center justify-content-end">
+                                                <div class="header-right d-flex align-items-center">
+                                                    <ul class="header-account d-none d-md-block mr-26">
+                                                        <li class="d-none d-md-inline-block">
+                                                            <a href="login.html" data-toggle="tooltip" data-selector="true" data-placement="bottom" title="My Account" class="dark-black-color"><span><i class="fal fa-user-circle"> {{user.username}}</i></span>
+                                                            </a>
+                                                        </li>
+                                                    </ul>
+                                                    <ul class="header-compare header-wishlist d-none d-md-block position-relative mr-26 pl-30">
+                                                        <li class="d-none d-md-inline-block">
+                                                            <a href="{% url 'add_product' %}" data-toggle="tooltip" data-selector="true" data-placement="bottom" title="Compare" class="dark-black-color"><span><i class="fal fa-plus"> Add New</i></span>
+                                                            </a>
+                                                        </li>
+                                                    </ul>
+                                                    <ul class="header-wishlist d-none d-md-block mr-26 pl-30 position-relative">
+                                                        <li class="position-relative">
+                                                            <a href="wishlist.html" data-toggle="tooltip" data-selector="true" data-placement="bottom" title="View wishlist" class="dark-black-color"><span><i class="fal fa-heart"></i></span>
+                                                                <span class="s-count position-absolute theme-bg text-white text-center">0</span>
+                                                            </a>
+                                                        </li>
+                                                    </ul>
+                                                    <ul class="h-shop position-relative pl-30 d-none d-md-block">
+                                                        <li class="position-relative">
+                                                            <ul class="header-cart-wrapper d-flex align-items-center">
+                                                                <li class="header-shopping-cart position-relative mr-15">
+                                                                    <span class="" data-toggle="tooltip" data-selector="true" data-placement="bottom" title="Add to cart"><i class="fal fa-shopping-bag"></i></span>
+                                                                    <span class="s-count position-absolute theme-bg text-white text-center">0</span>
+                                                                </li>
+                                                                <li class="cart-content">
+                                                                    <div class="my-cart">
+                                                                        <span class="d-block">My cart</span>
+                                                                    </div>
+                                                                    <div class="cart-item cursor-pinter d-flex align-items-center">
+                                                                        <span class="font600">0 item - $0 <span class="icon-chevron-down" ></span></span>
+                                                                    </div>
+                                                                </li>
+                                                            </ul><!-- /header-cart-wrapper -->
+                                                            
+                                                            <div class="header-shopping-cart-details border-t-gray1  position-absolute bg-white border-gray pl-30 pr-30 pt-30 pb-60">
+                                                            <div class="h-shop-cart-contetn pt-20 over-x-hidden over-y-scroll">
+                                                                <h5 class="mb-30 font500 title position-relative hvr ">Your Cart</h5>
+                                                                <p>No products in the cart.</p>
+                                                            </div>
+                                                            <div class="d-sm-flex justify-content-between">
+                                                                <a data-animation="fadeInUp" data-delay="1.7s" href="#" class="web-btn mt-25 d-inline-block text-uppercase white theme-bg position-relative over-hidden pl-30 pr-30 ptb-17">view cart</a>
+                                                                <a data-animation="fadeInUp" data-delay="1.7s" href="#" class="web-btn mt-25 d-inline-block text-uppercase white theme-bg position-relative over-hidden pl-30 pr-30 ptb-17">checkout</a>
+                                                            </div>
+                                                            </div><!-- /header-shopping-cart -->
+                                                        </li>
+                                                    </ul><!-- /h-shop -->
+                                                </div><!-- /header-right -->
+                                            </div>
+                                            {% else %}
+                                            <div class="col-xxl-4 col-xl-5  col-lg-5  col-md-9  col-sm-0 col-0  pl-0 d-flex  align-items-center justify-content-end">
+                                                <div class="header-right d-flex align-items-center">
+                                                    <ul class="header-account d-none d-md-block mr-26">
+                                                        <li class="d-none d-md-inline-block">
+                                                            <a href="{% url 'login' %}" data-toggle="tooltip" data-selector="true" data-placement="bottom" title="My Account" class="dark-black-color"><span><i class="fal fa-login">Login</i></span>
+                                                            </a>
+                                                        </li>
+                                                    </ul>
+                                                    <ul class="header-wishlist d-none d-md-block mr-26 pl-30 position-relative">
+                                                        <li class="position-relative">
+                                                            <a href="{% url 'register' %}" data-toggle="tooltip" data-selector="true" data-placement="bottom" title="View wishlist" class="dark-black-color"><span><i class="fal fa-register">Logout</i></span>
+                                                            </a>
+                                                        </li>
+                                                    </ul>
+                                                </div><!-- /header-right -->
+                                            </div>
+                                            {% endif %}
+                                            <!-- /col -->
+                                        </div><!-- /row -->
+                                    </div><!-- header-top -->
+                                    <div class="header-bottom home1-header-bottom" id="header-sticky">
+                                        <div class="row align-items-center justify-content-lg-between position-relative">
+                                            <div class="col-xxl-8 col-xl-8 col-lg-9 col-md-1 col-sm-1 col-1 pr-0 d-flex align-items-center position-static">
+                                                <div class="main-menu main-menu-1">
+                                                    <nav id="mobile-menu">
+                                                        <ul class="d-block">
+                                                            <li><a class="active dp-menu" href="index-2.html">Home</a>
+                                                                <ul class="mega-menu box-shadow-gray pt-25 pb-20 pl-30 pr-30">
+                                                                    <li><a href="index-2.html">Home page 01</a></li>
+                                                                    <li><a href="index-3.html">Home page 02</a></li>
+                                                                    <li><a href="index-4.html">Home page 03</a></li>
+                                                                </ul>
+                                                            </li>
+                                                            <li>
+                                                                <a class="dp-menu" href="shop.html">Pages</a>
+                                                                <ul class="mega-menu box-shadow-gray pt-25 pb-20 pl-30 pr-30">
+                                                                    <li><a href="shop.html">Shop</a></li>
+                                                                    <li><a href="product-details.html">Product Details</a></li>
+                                                                    <li>
+                                                                        <a href="shopping-cart.html">Shopping cart</a>
+                                                                    </li>
+                                                                    <li>
+                                                                        <a href="checkout.html">Checkout</a>
+                                                                    </li>
+                                                                    <li>
+                                                                        <a href="wishlist.html">Wishlist </a>
+                                                                    </li>
+                                                                    <li>
+                                                                        <a href="register.html">Register</a>
+                                                                    </li>
+                                                                    <li>
+                                                                        <a href="login.html">Login</a>
+                                                                    </li>
+                                                                    <li><a href="contact-us.html">Contact</a></li>
+                                                                    <li><a href="terms-and-condition.html">Terms & Condition</a></li>
+                                                                    <li><a href="page-not-found.html">404 Page</a></li>
+                                                                </ul>
+                                                            </li>
+                                                            <li><a class="dp-menu" href="shop.html">Accessories</a>
+                                                                <ul class="mega-menu mega-dropdown-menu  box-shadow-gray pt-25 pb-20 pl-30 pr-30">
+                                                                    <li><a href="product-details.html">Thermometers</a></li>
+                                                                    <li><a href="product-details.html">Pipettes</a></li>
+                                                                    <li><a href="product-details.html">Biopsy tools</a></li>
+                                                                    <li><a href="product-details.html">Claws and forceps</a></li>
+                                                                    <li><a href="product-details.html">Plaster tools</a></li>
+                                                                    <li><a href="product-details.html">Scissors</a></li>
+                                                                </ul>
+                                                            </li>
+                                                            <li>
+                                                                <a href="shop.html">Medicines</a>
+                                                            </li>
+                                                            <li><a class="dp-menu" href="blog.html">Blog</a>
+                                                                <ul class="mega-menu mega-dropdown-menu  box-shadow-gray pt-25 pb-20 pl-30 pr-30">
+                                                                    <li><a href="blog.html">Blog page</a></li>
+                                                                    <li><a href="blog-details.html">Blog details</a></li>
+                                                                </ul>
+                                                            </li>
+                                                            <li>
+                                                                <a class="mr-0" href="contact-us.html">Contact</a>
+                                                            </li>
+                                                        </ul>
+                                                    </nav>
+                                                </div><!-- /main-menu -->
+                                            </div><!-- /col -->
+                                            <div class="col-xxl-4 col-xl-4  col-lg-3 col-md-11 col-sm-12 col-12 pl-0">
+                                                <div class="header-bottom-right d-flex align-items-center justify-content-end">
+                                                    <ul class="free-order d-xl-block pr-20">
+                                                        <li>
+                                                            <a href="shop.html">Free Shipping</a>
+                                                        </li>
+                                                    </ul><!-- /free-order -->
+                                                    <ul class="track-order pl-20 pr-20 position-relative">
+                                                        <li>
+                                                            <a href="#">Track Order</a>
+                                                        </li>
+                                                    </ul><!-- /track-order -->
+                                                    <ul class="news-letter pl-20 position-relative">
+                                                        <li class="position-relative">
+                                                            <a class="newsletter-tootle" href="#">Newsletter</a>
+                                                        </li>
+                                                        <li class="subscribe-form-area white-bg border-t-gray1 position-absolute subscribe-form-area1 pt-30 pl-25 pr-25 pb-30">
+                                                            <h5 class="title position-relative d-inline-block font500 light-black-color2 mb-20 hvr">Join Our Newsletter</h5>
+                                                            <form action="#">
+                                                                <div class="">
+                                                                    <div class="subscribe-info position-relative mb-15 w-100">
+                                                                        <input class="sub-name form-control border-0 pl-35 theme-color light-theme-bg w-100" type="email" name="name" id="sub-name" placeholder="Enter Your Email Address">
+                                                                    </div>
+                                                                    <div class="subscribe-btn">
+                                                                        <div class="d-inline-block">
+                                                                            <a href="#" class="web-btn theme-border1 d-inline-block text-capitalize white theme-bg position-relative over-hidden pl-35 pr-35 ptb-12">Subscribe</a>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="save-info d-flex align-items-start mb-15 mt-18">
+                                                                    <input class="p-0 mr-10" type="checkbox" aria-label="Checkbox for following text input">
+                                                                    <p class="mb-0 cursor-pinter light-black-color7">
+                                                                        Accept
+                                                                        <a class="light-black-color7 line-height-1" href="terms-and-condition.html">Terms & Conditions</a>
+                                                                        and
+                                                                        <a class="light-black-color7 line-height-1" href="privacy-page.html">Privacy Policy</a>
+                                                                    </p>
+                                                                </div><!-- /save-info -->
+                                                            </form>
+                                                        </li>
+                                                    </ul><!-- /news-letter -->
+                                                    <div class="d-block d-lg-none">
+                                                        <a class="mobile-menubar pt-0 ml-20 hvr" href="javascript:void(0);"><span class="icon-menu"></span></a>
+                                                    </div><!-- /mobile-menubar -->
+                                                </div><!-- /header-bottom-right -->
+                                            </div><!-- /col -->
+                                        </div><!-- /row -->
+                                    </div><!-- /header-bottom -->
+                                </div><!-- /header-right-area -->
+                            </div><!-- /col -->
+                        </div><!-- /row -->
+                    </div><!-- /container-f -->
+                </div><!-- /header -->
+            </div><!-- /header-area -->
+        </header>
+        <!--  header-area-end  -->
+        <!-- mobile menu -->
+        <div class="mobile-menu-area pt-30 pb-30 d-lg-none">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-6">
+                        <a href="{% url 'index' %}">
+                            <div class="logo">
+                                <img src="{% static 'images/logo/logo-theme.png' %}" alt="">
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-6 ">
+                        <button class="mobile-menubar bar-style">
+                            <i class="fal fa-bars"></i>
+                        </button>
+                        <ul class="h-shop position-relative pl-25 d-md-block float-end pr-10">
+                            <li class="position-relative">
+                                <ul class="header-cart-wrapper d-flex align-items-center">
+                                    <li class="header-shopping-cart cart-item position-relative">
+                                        <span class="" data-toggle="tooltip" data-selector="true" data-placement="bottom" title="Add to cart"><i class="fal fa-shopping-bag"></i></span>
+                                        <span class="s-count position-absolute h2-theme-bg text-white text-center">0</span>
+                                    </li>
+                                </ul><!-- /header-cart-wrapper -->
+                                
+                                <div class="header-shopping-cart-details border-t-gray1 mt-1 position-absolute bg-white border-gray pl-30 pr-30 pt-35 pb-60">
+                                <div class="h-shop-cart-contetn pt-20 over-x-hidden over-y-scroll">
+                                    <h5 class="mb-30 font500 position-relative hvr2">Your Cart</h5>
+                                    <p>No products in the cart.</p>
+                                </div>
+                                <div class="d-sm-flex justify-content-between">
+                                    <a data-animation="fadeInUp" data-delay="1.7s" href="#" class="web-btn h2-web-btn mt-25 d-inline-block text-uppercase white h2-theme-bg position-relative over-hidden pl-30 pr-30 ptb-12 line-height-1 font12">view cart</a>
+                                    <a data-animation="fadeInUp" data-delay="1.7s" href="#" class="web-btn h2-web-btn mt-25 d-inline-block text-uppercase white h2-theme-bg position-relative over-hidden pl-30 pr-30 ptb-12 line-height-1 font12">checkout</a>
+                                </div>
+                                </div><!-- /header-shopping-cart -->
+                            </li>
+                        </ul><!-- /h-shop -->
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--  ====== header extra info start================================== -->
+        <!-- side-mobile-menu start -->
+        <div class="side-mobile-menu bg-white pt-20 pb-30 pl-40 pr-40 pb-100 d-lg-none">
+            <div class="close-icon d-flex justify-content-end mt-0">
+                <a class="close-menu d-block" href="javascript:void(0);"><span class="icon-clear"></span></a>
+            </div>
+
+            <div class="header-search-content position-relative d-block d-xl-none mt-20">
+                <form action="#" class="position-relative">
+                    <input class="form-control rounded-0 h5-theme-color px-0" type="text" placeholder="Enter Keyword...">
+                    <a class="position-absolute primary-color d-block" href="#"><span class="icon-search"></span></a>
+                </form>
+            </div>
+            <div class="mobile-menu mt-10"></div>
+            <div class="menu-login pt-10 d-block d-md-none">
+                <ul class="header-login d-flex justify-content-between mobile-border-b ">
+                    <li><a href="login.html">My Account</a></li>
+                    <li><a href="login.html"><i class="fal fa-user-circle"></i></a></li>
+                </ul>
+                <ul class="header-heart d-flex justify-content-between mobile-border-b">
+                    <li><a href="wishlist.html">Wishlist</a></li>
+                    <li><a href="wishlist.html"><span class="icon-heart"></span></a></li>
+                </ul>
+            </div><!-- /header-right -->
+
+
+            <h6 class="light-black-color2 font600 mt-30 pb-1 border-primary-b d-inline-block">Contact us</h6>
+            <ul class="contact-add mt-20">
+                <li class="mb-15 primary-color">
+                    <span class="pr-1"><i class="fas fa-map-marker-alt"></i></span> 
+                    102 Robert Mugabe Eastgate Mall Harare Zimbabwe
+                </li>
+                <li class="mb-20 primary-color">
+                    <span class="pr-1"><i class="far fa-envelope"></i></span> 
+                    <a href="https://www.devsnews.com/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="62010d0c1603011622071a030f120e074c010d0f">[email&#160;protected]</a>
+                </li>
+                <li class="mb-15">
+                    <a class=" primary-color" href="tell:+01500123994"><span class="pr-1"><i class="fas fa-phone"></i></span> +263 78 470 5842</a>
+                </li>
+            </ul>
+            <ul class="social-link pt-2 mb-150">
+                <li class="d-inline-block">
+                    <a class="active  primary-color-center pr-0 d-inline-block transition-3" href="#"><i class="fab fa-facebook-f"></i></a>
+                </li>
+                <li class="d-inline-block">
+                    <a class=" primary-color text-center pr-0 d-inline-block transition-3" href="#"><i class="fab fa-twitter"></i></a>
+                </li>
+                <li class="d-inline-block">
+                    <a class=" primary-color text-center pr-0 d-inline-block transition-3" href="#"><i class="fab fa-instagram"></i></a>
+                </li>
+                <li class="d-inline-block">
+                    <a class=" primary-color text-center pr-0 d-inline-block transition-3" href="#"><i class="fab fa-behance"></i></a>
+                </li>
+                <li class="d-inline-block">
+                    <a class=" primary-color text-center pr-0 d-inline-block transition-3" href="#"><i class="fab fa-youtube"></i></a>
+                </li>
+            </ul><!-- social-link -->
+        </div><!-- /side-mobile-menu -->
+        <div class="body-overlay"></div>
+        <!-- header extra info end  -->
+
+        <main>
+
+            <!-- ======slider-area-start=========================================== -->
+            <div class="slider-area over-hidden slider1">
+                <div class="slider-active">
+                    <div class="single-slider slider-height d-flex align-items-center" data-background="{% static 'images/slider/home1-slider1.jpg' %}" data-overlay="6">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-xl-12  col-lg-12  col-md-12  col-sm-10 col-12 d-flex align-items-center">
+                                        <div class="slider-content z-index1 position-absolute mt--12">
+                                            <h2 data-animation="fadeInLeft" data-delay="1s" class="light-black-color2 mb-1 text-capitalize pb-25 font500 font-pt">Antibacterial <br> Mask & Sanitizer</h2>
+                                            <p class="light-black-color2 font300 pb-25" data-animation="fadeInLeft" data-delay="1.5s">Tired of seeing disposable mask discarded on the floor?<br>
+                                                <span class="font500">Try our new green, eco-friendly masks!</span>
+                                            </p>
+                                            <a data-animation="fadeInUp" data-delay="1.7s" href="#" class="web-btn  d-inline-block text-uppercase white theme-bg position-relative over-hidden pl-30 pr-30 ptb-17">Shop Collection</a>
+                                        </div>
+                                </div><!-- /col -->
+                            </div><!-- /row -->
+                        </div><!-- /container -->
+                    </div><!-- /single-slider -->
+                    <div class="single-slider slider-height d-flex align-items-center" data-background="{% static 'images/slider/home1-slider2.jpg' %}" data-overlay="6">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-xl-12  col-lg-12  col-md-12  col-sm-10 col-12 d-flex align-items-center">
+                                        <div class="slider-content z-index1 position-absolute mt--12">
+                                            <h2 data-animation="fadeInLeft" data-delay="1s" class="light-black-color2 mb-1 text-capitalize pb-25 font500 font-pt">Electronical <br> Brushes 50% Off</h2>
+                                            <p class="light-black-color2 font300 pb-20" data-animation="fadeInLeft" data-delay="1.5s">Tired of seeing disposable mask discarded on the floor?<br>
+                                                <span class="font500">Try our new green, eco-friendly masks!</span>
+                                            </p>
+                                            <a data-animation="fadeInUp" data-delay="1.7s" href="#" class="web-btn  d-inline-block text-uppercase white theme-bg position-relative over-hidden pl-30 pr-30 ptb-17">Shop Collection</a>
+                                        </div>
+                                </div><!-- /col -->
+                            </div><!-- /row -->
+                        </div><!-- /container -->
+                    </div><!-- /single-slider -->
+                    <div class="single-slider slider-height d-flex align-items-center" data-background="{% static 'images/slider/home1-slider2.jpg' %}" data-overlay="6">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-xl-12  col-lg-12  col-md-12  col-sm-10 col-12 d-flex align-items-center">
+                                        <div class="slider-content z-index1 position-absolute mt--12">
+                                            <h2 data-animation="fadeInLeft" data-delay="1s" class="light-black-color2 mb-1 text-capitalize pb-25 font500 font-pt">Electronical <br> Brushes 50% Off</h2>
+                                            <p class="light-black-color2 font300 pb-20" data-animation="fadeInLeft" data-delay="1.5s">Tired of seeing disposable mask discarded on the floor?<br>
+                                                <span class="font500">Try our new green, eco-friendly masks!</span>
+                                            </p>
+                                            <a data-animation="fadeInUp" data-delay="1.7s" href="#" class="web-btn  d-inline-block text-uppercase white theme-bg position-relative over-hidden pl-30 pr-30 ptb-17">Shop Collection</a>
+                                        </div>
+                                </div><!-- /col -->
+                            </div><!-- /row -->
+                        </div><!-- /container -->
+                    </div><!-- /single-slider -->
+                </div><!-- /slider-active -->
+            </div>
+            <!-- slider-area-end=  -->
+
+            <!-- ====== category-lineup-area-start=========================================== -->
+            <div class="category-lineup-area pb-45">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-xxl-12 col-xl-12  col-lg-12  col-md-12  col-sm-12 col-12">
+                            <div class="category-lineup">
+                                <h2>Category Lineup</h2>
+                            </div>
+                        </div><!-- /col -->
+                        <div class="category-wrapper category-wrapper1 mt-15">
+                            <div class="row">
+                                <div class="col-xxl-2 col-xl-2  col-lg-2  col-md-4  col-sm-4 col-12">
+                                    <div class="category-widget mb-50">
+                                        <h5 class="title position-relative d-inline-block hvr mb-25">WOUND CARE</h5>
+                                        <ul>
+                                            <li>
+                                                <a href="shop.html">Accessories</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Bandages</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Gypsum foundations</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Patches and tapes</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Surgical sutures</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Swabs</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html"> Wound healing</a>
+                                            </li>
+                                        </ul>
+                                    </div><!-- /category-widget -->
+                                </div><!-- /col -->
+                                <div class="col-xxl-2 col-xl-2  col-lg-2  col-md-4  col-sm-4 col-12">
+                                    <div class="category-widget mb-50">
+                                        <h5 class="title position-relative d-inline-block hvr mb-25">HIGIENE</h5>
+                                        <ul>
+                                            <li>
+                                                <a href="shop.html">Disinfectants</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Disposable products</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Face Masks - protective</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Gloves</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Protective clothing</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Sterilization</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Surgical foils</a>
+                                            </li>
+                                        </ul>
+                                    </div><!-- /category-widget -->
+                                </div><!-- /col -->
+                                <div class="col-xxl-2 col-xl-2  col-lg-2  col-md-4  col-sm-4 col-12">
+                                    <div class="category-widget mb-50">
+                                        <h5 class="title position-relative d-inline-block hvr mb-25">LABORATORY</h5>
+                                        <ul>
+                                            <li>
+                                                <a href="shop.html">Accessories</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Devices</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Diagnostic tests</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Dyes</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Pipettes</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Tubes</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Test-tubes</a>
+                                            </li>
+                                        </ul>
+                                    </div><!-- /category-widget -->
+                                </div><!-- /col -->
+                                <div class="col-xxl-2 col-xl-2  col-lg-2  col-md-4  col-sm-4 col-12">
+                                    <div class="category-widget mb-50">
+                                        <h5 class="title position-relative d-inline-block hvr mb-25">TOOLS</h5>
+                                        <ul>
+                                            <li>
+                                                <a href="shop.html">Care products</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Claws and forceps</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Electrosurgery</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Needles</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Plaster tools</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Scalpels, blades</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Scissors</a>
+                                            </li>
+                                        </ul>
+                                    </div><!-- /category-widget -->
+                                </div><!-- /col -->
+                                <div class="col-xxl-2 col-xl-2  col-lg-2  col-md-4  col-sm-4 col-12">
+                                    <div class="category-widget mb-50">
+                                        <h5 class="title position-relative d-inline-block hvr mb-25">DIAGNOSIS</h5>
+                                        <ul>
+                                            <li>
+                                                <a href="shop.html">Accessories</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Biopsy tools</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Endoscopes</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Monitoring</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Otoscopes</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Oxygen concentrators</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Thermometers</a>
+                                            </li>
+                                        </ul>
+                                    </div><!-- /category-widget -->
+                                </div><!-- /col -->
+                                <div class="col-xxl-2 col-xl-2  col-lg-2  col-md-4  col-sm-4 col-12">
+                                    <div class="category-widget mb-50">
+                                        <h5 class="title position-relative d-inline-block hvr mb-25">EQUIPMENT</h5>
+                                        <ul>
+                                            <li>
+                                                <a href="shop.html">Blades</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Education</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Germicidal lamps</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Infusion stands</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Lighting</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Machines</a>
+                                            </li>
+                                            <li>
+                                                <a href="shop.html">Tables and assistants</a>
+                                            </li>
+                                        </ul>
+                                    </div><!-- /category-widget -->
+                                </div><!-- /col -->
+                            </div><!-- /row -->
+                        </div><!-- /category-wrapper -->
+                    </div><!-- /row -->
+                </div><!-- /container -->
+            </div>
+            <!-- category-lineup-area-end -->
+
+            <!-- ====== banner-area-start=========================================== -->
+            <div class="banner-area mb-60">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-xl-6 col-lg-6  col-md-12  col-sm-12 col-12 ">
+                            <div class="banner mb-30 transition-3 position-relative over-hidden ">
+                                <a href="shop.html" class="d-block">
+                                    <img class="img-zoom transition-3 width100 h-100" src="{% static 'images/banner/banner-img.jpg' %}" alt="">
+                                </a>
+                                <div class="banner-content mt--3 position-absolute transfY transfY50 pl-50">
+                                    <span class="banner-sub-tittle mt--4 d-block text-white font500">Get Upto 50% Flate</span>
+                                    <h3 class="text-white font500 pb-45">
+                                        <a href="product-details.html" class="text-white">Pressure Meter</a>
+                                    </h3>
+                                    <p class="text-white font300 pb-1">Free Shipping on Order Over $99.</p>
+                                    <a href="#" class="web-btn border-white01 d-inline-block text-capitalize white-bg light-black-color position-relative over-hidden pl-35 pr-35 ptb-12">Shop Now</a>
+                                </div>
+                            </div>
+                        </div><!-- /col -->
+                        <div class="col-xl-6 col-lg-6  col-md-12  col-sm-12 col-12 ">
+                            <div class="banner mb-30 transition-3 position-relative over-hidden wow">
+                                <a href="shop.html" class="d-block">
+                                    <img class="img-zoom transition-3 width100 h-100" src="{% static 'images/banner/banner-img2.jpg' %}" alt="">
+                                </a>
+                                <div class="banner-content mt--3 position-absolute transfY transfY50 pl-50">
+                                    <span class="banner-sub-tittle banner-sub-tittle2 mt--4 d-block secondary-color font500">Premium Quality Items</span>
+                                    <h3 class="font500 pb-40 light-black-color2 font-pt">
+                                        <a href="product-details.html">Hand Sanitizer</a>
+                                    </h3>
+                                    <p class="font300 pb-1 light-black-color2 font300">Care of loved ones. Hand Cleaner.</p>
+                                    <a href="shop.html" class="web-btn theme-border1 d-inline-block text-capitalize white theme-bg position-relative over-hidden pl-35 pr-35 ptb-12">Shop Now</a>
+                                </div>
+                            </div>
+                        </div><!-- /col -->
+                    </div><!-- /row -->
+                </div><!-- /container -->
+            </div>
+            <!-- banner-area-end -->
+
+            <!-- ====== product-area-start================================ -->
+            <div class="product-area">
+                <div class="container">
+                    <div class="product-content single-product-tab-content">
+                        <div class="row">
+                            <div class="col-xl-12  col-lg-12  col-md-12  col-sm-12 col-12 pb-15">
+                                <div class="section-title text-center">
+                                    <h3 class="font-pt light-black-color2 pb-1">Unmissed Products</h3>
+                                    <p class="light-black-color7 font300">Sed ut perspiciatis undeous omniiste natusing error</p>
+                                </div><!-- /section-title -->
+                            </div><!-- /col -->
+                        </div><!-- /row -->
+                        <div class="product-wrapper mt-1">
+                            <div class="row">
+                                
+                                <div class="col-xl-9  col-lg-8  col-md-12  col-sm-12 col-12">
+                                    <div class="popular-product">
+                                        <div class="row product-active">
+                                            <div class="col-xl-4 col-lg-3  col-md-6 col-sm-6 col-12 plr-14">
+                                                {% for product in products %}
+                                                <div class="single-product mb-30">
+                                                   
+                                                    <div class="single-product-img position-relative over-hidden">
+                                                        <div class="single-product-label position-absolute theme-bg text-center  transition-3 z-index1">	
+                                                            <span class="white text-uppercase d-block font500">-20%</span>	
+                                                        </div><!-- /product-label -->
+                                                        <a class="position-relative d-block" href="product-details.html">
+                                                            <img src="{{product.img.url}}" class="w-100" alt="product">
+                                                        </a>
+                                                        <div class="single-product-info position-absolute mt-25 text-center transition-3">
+                                                            <div class="countdown-time d-flex  justify-content-center">
+                                                                <div class="timer">
+                                                                    <div class="d-flex" data-countdown="2020/4/11"></div>
+                                                                </div>
+                                                            </div><!-- /countdown-time -->
+                                                            <div class="rating rating-shop d-flex justify-content-center mt-25">
+                                                                <ul class="d-flex mr-2">
+                                                                    <li>
+                                                                        <span ><i class="fas fa-star"></i></span>
+                                                                    </li>
+                                                                    <li>
+                                                                        <span ><i class="fas fa-star"></i></span>
+                                                                    </li>
+                                                                    <li>
+                                                                        <span ><i class="fas fa-star"></i></span>
+                                                                    </li>
+                                                                    <li>
+                                                                        <span ><i class="far fa-star"></i></span>
+                                                                    </li>
+                                                                    <li>
+                                                                        <span ><i class="far fa-star"></i></span>
+                                                                    </li>
+                                                                </ul>
+                                                            </div><!-- /rating -->
+                                                            <h6 class="light-black-color2"><a href="product-details.html">{{product.name}}</a></h6>
+                                                            <ul class="single-product-price d-flex mt-2 transition-3 justify-content-center">
+                                                                <li>
+                                                                    <span class="pr-2 d-inline-block"><del>$96.00</del></span>
+                                                                    <span class="theme-color d-inline-block font600">{{product.price}}</span>
+                                                                </li>
+                                                            </ul><!-- /single-product-price -->
+                                                        </div>
+                                                    </div><!-- /single-product-img -->
+                                                    
+                                                </div><!-- /single-product -->
+                                                {% endfor %}
+                                            </div>
+                                        </div><!-- /row -->
+                                    </div>
+                                </div><!-- /col -->
+                                
+                                
+                            </div><!-- /row -->
+                        </div><!-- /product-wrapper -->
+
+                    </div><!-- /product-content -->
+
+                </div><!-- /container -->
+            </div>
+            <!-- product-area-end  -->
+            
+            <!-- ====== most-purchased-item-area-start================================ -->
+            <div class="most-purchased-item-area most-purched-2 most-purchased-item-bg mt-100 pt-120 pb-120" data-background="{% static 'images/bg/purchased-item-bg.jpg' %}">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-xxl-9 col-xl-9 col-lg-10  col-md-12  col-sm-12 col-12 offset-xxl-3 offset-xl-3 offset-lg-2 ">
+                            <div class="most-purchased-item-wrapper purchased-item-2  wow" data-wow-duration="1.5s" >
+                                <h3 class="font-pt light-black-color2 pb-1">Most Purchased Item</h3>
+
+                               <div class="pl-15 pr-15">
+                                <div class="row most-purchased-item-active white-bg mt-25">
+                                    <div class="col-xl-4 col-lg-3  col-md-6  col-sm-6 col-12 plr-14">
+                                        <div class="single-product mb-10">
+                                            <div class="single-product-img position-relative over-hidden">
+                                                <div class="single-product-label position-absolute theme-bg text-center  transition-3 z-index1">	
+                                                    <span class="white text-uppercase d-block font500">-20%</span>	
+                                                </div><!-- /product-label -->
+                                               <div class="most-purchased-item-img  position-relative text-center">
+                                                    <a class="position-relative d-block" href="product-details.html">
+                                                        <img src="{% static 'images/product/product10.jpg' %}" alt="product">
+                                                    </a>
+                                                    <div class="countdown-time d-flex  justify-content-center position-absolute width100">
+                                                        <div class="timer">
+                                                            <div class="d-flex" data-countdown="2021/4/11"></div>
+                                                        </div>
+                                                    </div><!-- /countdown-time -->
+                                               </div>
+                                                <div class="single-product-info text-center transition-3">
+                                                    <div class="rating rating-shop d-flex justify-content-center">
+                                                        <ul class="d-flex mr-2">
+                                                            <li>
+                                                                <span ><i class="fas fa-star"></i></span>
+                                                            </li>
+                                                            <li>
+                                                                <span ><i class="fas fa-star"></i></span>
+                                                            </li>
+                                                            <li>
+                                                                <span ><i class="fas fa-star"></i></span>
+                                                            </li>
+                                                            <li>
+                                                                <span ><i class="far fa-star"></i></span>
+                                                            </li>
+                                                            <li>
+                                                                <span ><i class="far fa-star"></i></span>
+                                                            </li>
+                                                        </ul>
+                                                    </div><!-- /rating -->
+                                                    <h6 class="light-black-color2"><a href="product-details.html">Surgical Face Disinfection</a></h6>
+                                                    <ul class="single-product-price d-flex mt-2 transition-3 justify-content-center">
+                                                        <li>
+                                                            <span class="pr-2 d-inline-block"><del>$96.00</del></span>
+                                                            <span class="theme-color d-inline-block font600">$59.66</span>
+                                                        </li>
+                                                    </ul><!-- /single-product-price -->
+                                                </div>
+                                            </div><!-- /single-product-img -->
+                                        </div><!-- /single-product -->
+                                    </div><!-- /col -->
+                                    <div class="col-xl-4 col-lg-3  col-md-6  col-sm-6 col-12 plr-14">
+                                        <div class="single-product mb-1">
+                                            <div class="single-product-img position-relative over-hidden">
+                                                <a class="position-relative d-block" href="product-details.html">
+                                                    <img src="{% static 'images/product/product11.jpg' %}" alt="product">
+                                                </a>
+                                                <div class="single-product-info text-center transition-3">
+                                                    <div class="rating rating-shop d-flex justify-content-center">
+                                                        <ul class="d-flex mr-2">
+                                                            <li>
+                                                                <span ><i class="fas fa-star"></i></span>
+                                                            </li>
+                                                            <li>
+                                                                <span ><i class="fas fa-star"></i></span>
+                                                            </li>
+                                                            <li>
+                                                                <span ><i class="fas fa-star"></i></span>
+                                                            </li>
+                                                            <li>
+                                                                <span ><i class="far fa-star"></i></span>
+                                                            </li>
+                                                            <li>
+                                                                <span ><i class="far fa-star"></i></span>
+                                                            </li>
+                                                        </ul>
+                                                    </div><!-- /rating -->
+                                                    <h6 class="light-black-color2"><a href="product-details.html">Bifunctional Scale X200</a></h6>
+                                                    <ul class="single-product-price d-flex mt-2 transition-3 justify-content-center">
+                                                        <li>
+                                                            <span class="theme-color d-inline-block font600">$109.00</span>
+                                                        </li>
+                                                    </ul><!-- /single-product-price -->
+                                                </div>
+                                            </div><!-- /single-product-img -->
+                                        </div><!-- /single-product -->
+                                    </div><!-- /col -->
+                                    <div class="col-xl-4 col-lg-3  col-md-6  col-sm-6 col-12 plr-14">
+                                        <div class="single-product mb-1">
+                                            <div class="single-product-img position-relative over-hidden">
+                                                <div class="single-product-label text-label position-absolute theme-bg text-center  transition-3 z-index1">	
+                                                    <span class="white d-block font500">New</span>	
+                                                </div><!-- /product-label -->
+                                                <a class="position-relative d-block" href="product-details.html">
+                                                    <img src="{% static 'images/product/product12.jpg' %}" alt="product">
+                                                </a>
+                                                <div class="single-product-info text-center transition-3">
+                                                    <div class="rating rating-shop d-flex justify-content-center">
+                                                        <ul class="d-flex mr-2">
+                                                            <li>
+                                                                <span ><i class="fas fa-star"></i></span>
+                                                            </li>
+                                                            <li>
+                                                                <span ><i class="fas fa-star"></i></span>
+                                                            </li>
+                                                            <li>
+                                                                <span ><i class="fas fa-star"></i></span>
+                                                            </li>
+                                                            <li>
+                                                                <span ><i class="far fa-star"></i></span>
+                                                            </li>
+                                                            <li>
+                                                                <span ><i class="far fa-star"></i></span>
+                                                            </li>
+                                                        </ul>
+                                                    </div><!-- /rating -->
+                                                    <h6 class="light-black-color2"><a href="product-details.html">Nursing Care Protection</a></h6>
+                                                    <ul class="single-product-price d-flex mt-2 transition-3 justify-content-center">
+                                                        <li>
+                                                            <span class="pr-2 d-inline-block"><del>$94.00</del></span>
+                                                            <span class="theme-color d-inline-block font600">$31.50</span>
+                                                        </li>
+                                                    </ul><!-- /single-product-price -->
+                                                </div>
+                                            </div><!-- /single-product-img -->
+                                        </div><!-- /single-product -->
+                                    </div><!-- /col -->
+                                    <div class="col-xl-4 col-lg-3  col-md-6  col-sm-6 col-12 plr-14">
+                                        <div class="single-product mb-1">
+                                            <div class="single-product-img position-relative over-hidden">
+                                                <div class="single-product-label position-absolute theme-bg text-center  transition-3 z-index1">	
+                                                    <span class="white text-uppercase d-block font500">-20%</span>	
+                                                </div><!-- /product-label -->
+                                               <div class="most-purchased-item-img  position-relative text-center">
+                                                    <a class="position-relative d-block" href="product-details.html">
+                                                        <img src="{% static 'images/product/product10.jpg' %}" alt="product">
+                                                    </a>
+                                                    <div class="countdown-time d-flex  justify-content-center position-absolute width100">
+                                                        <div class="timer">
+                                                            <div class="d-flex" data-countdown="2021/4/11"></div>
+                                                        </div>
+                                                    </div><!-- /countdown-time -->
+                                               </div>
+                                                <div class="single-product-info text-center transition-3">
+                                                    <div class="rating rating-shop d-flex justify-content-center">
+                                                        <ul class="d-flex mr-2">
+                                                            <li>
+                                                                <span ><i class="fas fa-star"></i></span>
+                                                            </li>
+                                                            <li>
+                                                                <span ><i class="fas fa-star"></i></span>
+                                                            </li>
+                                                            <li>
+                                                                <span ><i class="fas fa-star"></i></span>
+                                                            </li>
+                                                            <li>
+                                                                <span ><i class="far fa-star"></i></span>
+                                                            </li>
+                                                            <li>
+                                                                <span ><i class="far fa-star"></i></span>
+                                                            </li>
+                                                        </ul>
+                                                    </div><!-- /rating -->
+                                                    <h6 class="light-black-color2"><a href="product-details.html">Surgical Face Disinfection</a></h6>
+                                                    <ul class="single-product-price d-flex mt-2 transition-3 justify-content-center">
+                                                        <li>
+                                                            <span class="pr-2 d-inline-block"><del>$96.00</del></span>
+                                                            <span class="theme-color d-inline-block font600">$59.66</span>
+                                                        </li>
+                                                    </ul><!-- /single-product-price -->
+                                                </div>
+                                            </div><!-- /single-product-img -->
+                                        </div><!-- /single-product -->
+                                    </div><!-- /col -->
+                                    <div class="col-xl-4 col-lg-3  col-md-6  col-sm-6 col-12 plr-14">
+                                        <div class="single-product mb-1">
+                                            <div class="single-product-img position-relative over-hidden">
+                                                <a class="position-relative d-block" href="product-details.html">
+                                                    <img src="{% static 'images/product/product11.jpg' %}" alt="product">
+                                                </a>
+                                                <div class="single-product-info text-center transition-3">
+                                                    <div class="rating rating-shop d-flex justify-content-center">
+                                                        <ul class="d-flex mr-2">
+                                                            <li>
+                                                                <span ><i class="fas fa-star"></i></span>
+                                                            </li>
+                                                            <li>
+                                                                <span ><i class="fas fa-star"></i></span>
+                                                            </li>
+                                                            <li>
+                                                                <span ><i class="fas fa-star"></i></span>
+                                                            </li>
+                                                            <li>
+                                                                <span ><i class="far fa-star"></i></span>
+                                                            </li>
+                                                            <li>
+                                                                <span ><i class="far fa-star"></i></span>
+                                                            </li>
+                                                        </ul>
+                                                    </div><!-- /rating -->
+                                                    <h6 class="light-black-color2"><a href="product-details.html">Bifunctional Scale X200</a></h6>
+                                                    <ul class="single-product-price d-flex mt-2 transition-3 justify-content-center">
+                                                        <li>
+                                                            <span class="theme-color d-inline-block font600">$109.00</span>
+                                                        </li>
+                                                    </ul><!-- /single-product-price -->
+                                                </div>
+                                            </div><!-- /single-product-img -->
+                                        </div><!-- /single-product -->
+                                    </div><!-- /col -->
+                                    <div class="col-xl-4 col-lg-3  col-md-6  col-sm-6 col-12 plr-14">
+                                        <div class="single-product mb-1">
+                                            <div class="single-product-img position-relative over-hidden">
+                                                <div class="single-product-label text-label position-absolute theme-bg text-center  transition-3 z-index1">	
+                                                    <span class="white d-block font500">New</span>	
+                                                </div><!-- /product-label -->
+                                                <a class="position-relative d-block" href="product-details.html">
+                                                    <img src="{% static 'images/product/product12.jpg' %}" alt="product">
+                                                </a>
+                                                <div class="single-product-info text-center transition-3">
+                                                    <div class="rating rating-shop d-flex justify-content-center">
+                                                        <ul class="d-flex mr-2">
+                                                            <li>
+                                                                <span ><i class="fas fa-star"></i></span>
+                                                            </li>
+                                                            <li>
+                                                                <span ><i class="fas fa-star"></i></span>
+                                                            </li>
+                                                            <li>
+                                                                <span ><i class="fas fa-star"></i></span>
+                                                            </li>
+                                                            <li>
+                                                                <span ><i class="far fa-star"></i></span>
+                                                            </li>
+                                                            <li>
+                                                                <span ><i class="far fa-star"></i></span>
+                                                            </li>
+                                                        </ul>
+                                                    </div><!-- /rating -->
+                                                    <h6 class="light-black-color2"><a href="product-details.html">Nursing Care Protection</a></h6>
+                                                    <ul class="single-product-price d-flex mt-2 transition-3 justify-content-center">
+                                                        <li>
+                                                            <span class="pr-2 d-inline-block"><del>$94.00</del></span>
+                                                            <span class="theme-color d-inline-block font600">$31.50</span>
+                                                        </li>
+                                                    </ul><!-- /single-product-price -->
+                                                </div>
+                                            </div><!-- /single-product-img -->
+                                        </div><!-- /single-product -->
+                                    </div><!-- /col -->
+                                </div><!-- /row -->
+                               </div>
+                            </div><!-- /most-purchased-item-wrapper -->
+                        </div><!-- /col -->
+                    </div><!-- /row -->
+                </div><!-- /container -->
+            </div>
+            <!-- most-purchased-item-area-end  -->
+
+            <!-- ====== brand-logo-area-start ========================================= -->
+            <div class="brand-logo-area bg-white over-hidden">
+                <div class="container border-t-gray pt-55 pb-55">
+                    <div class="mlr--55">
+                        <div class="row brand-active d-flex align-items-center ">
+                            <div class="col-xl-12  col-lg-2  col-md-2  col-sm-2 col-2">
+                                <div class="text-center">
+                                    <a href="#" class="d-block">
+                                        <img class="d-inline-block" src="{% static 'images/brand/brand1.png' %}" alt="">
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="col-xl-12  col-lg-2  col-md-2  col-sm-2 col-2">
+                                <div class="text-center">
+                                    <a href="#" class="d-block">
+                                        <img class="d-inline-block" src="{% static 'images/brand/brand2.png' %}" alt="">
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="col-xl-12  col-lg-2  col-md-2  col-sm-2 col-2">
+                                <div class="text-center">
+                                    <a href="#" class="d-block">
+                                        <img class="d-inline-block" src="{% static 'images/brand/brand3.png' %}" alt="">
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="col-xl-12  col-lg-2  col-md-2  col-sm-2 col-2">
+                                <div class="text-center">
+                                    <a href="#" class="d-block">
+                                        <img class="d-inline-block" src="{% static 'images/brand/brand4.png' %}" alt="">
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="col-xl-12  col-lg-2  col-md-2  col-sm-2 col-2">
+                                <div class="text-center">
+                                    <a href="#" class="d-block">
+                                        <img class="d-inline-block" src="{% static 'images/brand/brand5.png' %}" alt="">
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="col-xl-12  col-lg-2  col-md-2  col-sm-2 col-2">
+                                <div class="text-center">
+                                    <a href="#" class="d-block">
+                                        <img class="d-inline-block" src="{% static 'images/brand/brand6.png' %}" alt="">
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="col-xl-12  col-lg-2  col-md-2  col-sm-2 col-2">
+                                <div class="text-center">
+                                    <a href="#" class="d-block">
+                                        <img class="d-inline-block" src="{% static 'images/brand/brand3.png' %}" alt="">
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="col-xl-12  col-lg-2  col-md-2  col-sm-2 col-2">
+                                <div class="text-center">
+                                    <a href="#" class="d-block">
+                                        <img class="d-inline-block" src="{% static 'images/brand/brand5.png' %}" alt="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div><!-- /brand-active -->
+                    </div>
+                </div><!-- /container -->
+            </div>
+            <!-- brand-logo-area-end  -->
+
+            <!-- ====== blog-area-start=============================================== -->
+            <div class="blog-area pb-20">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-xl-12  col-lg-12  col-md-12  col-sm-12 col-12">
+                            <div class="section-title text-center">
+                                <h3 class="font-pt light-black-color2 pb-1">Latest News & Blog</h3>
+                                <p class="light-black-color7 font300">Sed ut perspiciatis undeous omniiste natusing error</p>
+                            </div><!-- /section-title -->
+                        </div><!-- /col -->
+                    </div><!-- /row -->
+                    <div class="row news-post-active">
+                        <div class="col-xl-4  col-lg-4  col-md-4  col-sm-12 col-12 plr-20">
+                            <div class="single-blog mb-30">
+                                <div class="blog-img position-relative transition-3 mt-25">
+                                    <div class=" over-hidden">
+                                        <a href="blog-details.html"><img class="img-zoom" src="{% static 'images/blog/blog-1.jpg' %}" alt=""></a>
+                                        <div class="blog-shadow position-absolute transition-5 light-theme-bg"></div>
+                                        <div class="date position-absolute left-0 bottom-0 d-flex mb-20 ml-30">
+                                            <a href="#" class="web-btn border-white01 d-inline-block text-capitalize white-bg theme-color position-relative over-hidden pl-35 pr-35 ptb-12">
+                                                <span> 25</span>
+                                                <span> Aug</span>
+                                                <span> 2021</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div><!-- /blog-img -->
+                                <div class="single-blog-content position-relative transition-5 pt-3 pr-25 pb-40">
+                                    <h5><a class="pb-15 d-block light-black-color2" href="blog-details.html">The Importance of Instagram Metrics and Where to Find Them!</a></h5>
+                                    <p class="pb-1 light-black-color7">The standard chunk of Lorem Ipsum used since
+                                        1500s is reproduced below those interested.</p>
+                                    <a href="blog-details.html" class="border-b-white01 title primary-color2 font700 d-inline-block text-capitalize position-relative hvr">Read More<span class="pl-2d-inline-block"> 
+                                        <span class="icon-chevron-right"></span>
+                                    </span></a>
+                                </div>
+                            </div>
+                        </div><!-- /col -->
+                        <div class="col-xl-4  col-lg-4  col-md-4  col-sm-12 col-12 plr-20">
+                            <div class="single-blog mb-30">
+                                <div class="blog-img position-relative transition-3 mt-25">
+                                    <div class=" over-hidden">
+                                        <a href="blog-details.html"><img class="img-zoom" src="{% static 'images/blog/blog-2.jpg' %}" alt=""></a>
+                                        <div class="blog-shadow position-absolute transition-5 light-theme-bg"></div>
+                                        <div class="date position-absolute left-0 bottom-0 d-flex mb-20 ml-30">
+                                            <a href="#" class="web-btn border-white01 d-inline-block text-capitalize white-bg theme-color position-relative over-hidden pl-35 pr-35 ptb-12">
+                                                <span> 25</span>
+                                                <span> Aug</span>
+                                                <span> 2021</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div><!-- /blog-img -->
+                                <div class="single-blog-content position-relative transition-5 pt-3 pr-25 pb-40">
+                                    <h5><a class="pb-15 d-block light-black-color2" href="blog-details.html">Don't Waste Time! 6 Facts Until You Reach Your Student</a></h5>
+                                    <p class="pb-1 light-black-color7">The standard chunk of Lorem Ipsum used since
+                                        1500s is reproduced below those interested.</p>
+                                    <a href="blog-details.html" class="border-b-white01 title primary-color2 font700 d-inline-block text-capitalize position-relative hvr">Read More<span class="pl-2d-inline-block"> 
+                                        <span class="icon-chevron-right"></span>
+                                    </span></a>
+                                </div>
+                            </div>
+                        </div><!-- /col -->
+                        <div class="col-xl-4  col-lg-4  col-md-4  col-sm-12 col-12 plr-20">
+                            <div class="single-blog mb-30">
+                                <div class="blog-img position-relative transition-3 mt-25">
+                                    <div class=" over-hidden">
+                                        <a href="blog-details.html"><img class="img-zoom" src="{% static 'images/blog/blog-3.jpg' %}" alt=""></a>
+                                        <div class="blog-shadow position-absolute transition-5 light-theme-bg"></div>
+                                        <div class="date position-absolute left-0 bottom-0 d-flex mb-20 ml-30">
+                                            <a href="#" class="web-btn border-white01 d-inline-block text-capitalize white-bg theme-color position-relative over-hidden pl-35 pr-35 ptb-12">
+                                                <span> 25</span>
+                                                <span> Aug</span>
+                                                <span> 2021</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div><!-- /blog-img -->
+                                <div class="single-blog-content position-relative transition-5 pt-3 pr-25 pb-40">
+                                    <h5><a class="pb-15 d-block light-black-color2" href="blog-details.html">Student On A Budget: 6 Tips From The Great Depression</a></h5>
+                                        <p class="pb-1 light-black-color7">The standard chunk of Lorem Ipsum used since
+                                            1500s is reproduced below those interested.</p>
+                                    <a href="blog-details.html" class="border-b-white01 title primary-color2 font700 d-inline-block text-capitalize position-relative hvr">Read More<span class="pl-2d-inline-block"> 
+                                        <span class="icon-chevron-right"></span>
+                                    </span></a>
+                                </div>
+                            </div>
+                        </div><!-- /col -->
+                    </div><!-- /row -->
+                </div><!-- /container -->
+            </div>
+            <!-- blog-area-end -->
+
+            <!-- ====== subscribe-area-start ========================================= -->
+            <div class="subscribe-area subscribe-1" >
+                <div class="container">
+                    <div class="border-t-gray1 border-b-gray1">
+                        <div class="row align-items-center">
+                            <div class="col-xxl-6 col-xl-6  col-lg-6  col-md-10  col-sm-12 col-12 offset-lg-0">
+                            <div class="subscribe-wrapper border-r-gray1 pt-50 pb-50 ">
+                                <div class="section-title mb-25">
+                                    <h3 class="font-pt light-black-color2 pb-1">Join Our Newsletter</h3>
+                                    <p class="light-black-color7">Get $20 Discount For The First Order & Also Free Shipping.</p>
+                                </div><!-- /section-title -->
+                                <div class="subscribe-form-area subscribe-form-area1">
+                                    <form action="#">
+                                        <div class="d-sm-flex align-items-center">
+                                            <div class="subscribe-info position-relative mr-6 mb-15">
+                                                <input class="sub-name form-control border-0 pl-35 theme-color light-theme-bg" type="email" name="name" id="n-sub-name" placeholder="Enter Your Email Address">
+                                            </div>
+                                            <div class="subscribe-btn mb-15">
+                                                <div class="d-inline-block">
+                                                    <a href="#" class="web-btn theme-border1 d-inline-block text-capitalize white theme-bg position-relative over-hidden pl-35 pr-35 ptb-12">Subscribe</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="save-info d-flex mb-15">
+                                            <input class="p-0 mr-10" type="checkbox" aria-label="Checkbox for following text input">
+                                            <p class="mb-0 cursor-pinter light-black-color7">
+                                                Accept
+                                                <a class="light-black-color7 line-height-1" href="terms-and-condition.html">Terms & Conditions</a>
+                                                and
+                                                <a class="light-black-color7 line-height-1" href="privacy-page.html">Privacy Policy</a>
+                                            </p>
+                                        </div><!-- /save-info -->
+                                    </form>
+                                </div>
+                            </div>
+                            </div><!-- /col -->
+                            <div class="col-xxl-6 col-xl-6  col-lg-6  col-md-12  col-sm-12 col-12">
+                            <div class="testimonial-area testimonial-active wow mb-60 mb-lg-0">
+                                    <div class="row d-flex align-items-center">
+                                        <div class="col-xl-4 col-lg-4  col-md-2  col-sm-3 col-12 pr-0 pr-0 pt-6 d-flex justify-sm-content-end justify-content-center">
+                                            <div class="testimonial-avater position-relative">
+                                                <img src="{% static 'images/bg/client-avater.png' %}" alt="">
+                                                <div class="quote position-absolute">
+                                                    <span class="theme-bg white d-block text-center"><i class="fas fa-quote-left"></i></span>
+                                                </div>
+                                                <div class="rating testi-review d-flex align-items-center justify-content-center mt-15">
+                                                    <ul class="d-flex mr-2">
+                                                        <li>
+                                                            <span ><i class="fas fa-star"></i></span>
+                                                        </li>
+                                                        <li>
+                                                            <span ><i class="fas fa-star"></i></span>
+                                                        </li>
+                                                        <li>
+                                                            <span ><i class="fas fa-star"></i></span>
+                                                        </li>
+                                                        <li>
+                                                            <span ><i class="far fa-star"></i></span>
+                                                        </li>
+                                                        <li>
+                                                            <span ><i class="far fa-star"></i></span>
+                                                        </li>
+                                                    </ul>
+                                                    <span class="light-black-color5 d-inline-block pl-1"> (3.5)</span>
+                                                </div><!-- /rating -->
+                                            </div><!-- /testimonial-abater -->
+                                        </div><!-- /col -->
+                                        <div class="col-xl-8  col-lg-8  col-md-7  col-sm-9 col-12  pt-6">
+                                            <div class="testimonial-comment pt-20">
+                                                <p class="light-black-color7">There are many variations of passage Lorem Ipsum
+                                                    available, but the majority have suffered alteration in
+                                                    some form, by injected humour.</p>
+                                                <div class="testimonial-info d-sm-flex testimonial-padding align-items-center pt-20">
+                                                    <h5 class="font600 light-black-color2 pr-10">Jennifer Lopaz</h5>
+                                                    <span class="theme-color">Sr. Authopedic</span>
+                                                </div>
+                                            </div>
+                                        </div><!-- /col -->
+                                    </div><!-- /row -->
+                                    <div class="row d-flex align-items-center">
+                                        <div class="col-xl-4 col-lg-4  col-md-2  col-sm-3 col-12 pr-0 pr-0 pt-6 d-flex justify-sm-content-end justify-content-center">
+                                            <div class="testimonial-avater position-relative">
+                                                <img src="{% static 'images/bg/client-avater.png' %}" alt="">
+                                                <div class="quote position-absolute">
+                                                    <span class="theme-bg white d-block text-center"><i class="fas fa-quote-left"></i></span>
+                                                </div>
+                                                <div class="rating testi-review d-flex align-items-center justify-content-center mt-15">
+                                                    <ul class="d-flex mr-2">
+                                                        <li>
+                                                            <span ><i class="fas fa-star"></i></span>
+                                                        </li>
+                                                        <li>
+                                                            <span ><i class="fas fa-star"></i></span>
+                                                        </li>
+                                                        <li>
+                                                            <span ><i class="fas fa-star"></i></span>
+                                                        </li>
+                                                        <li>
+                                                            <span ><i class="far fa-star"></i></span>
+                                                        </li>
+                                                        <li>
+                                                            <span ><i class="far fa-star"></i></span>
+                                                        </li>
+                                                    </ul>
+                                                    <span class="light-black-color5 d-inline-block pl-1"> (3.5)</span>
+                                                </div><!-- /rating -->
+                                            </div><!-- /testimonial-abater -->
+                                        </div><!-- /col -->
+                                        <div class="col-xl-8  col-lg-8  col-md-7  col-sm-9 col-12  pt-6">
+                                            <div class="testimonial-comment pt-20">
+                                                <p class="light-black-color7">There are many variations of passage Lorem Ipsum
+                                                    available, but the majority have suffered alteration in
+                                                    some form, by injected humour.</p>
+                                                <div class="testimonial-info d-sm-flex align-items-center pt-20">
+                                                    <h5 class="font600 light-black-color2 pr-10">Jennifer Lopaz</h5>
+                                                    <span class="theme-color">Sr. Authopedic</span>
+                                                </div>
+                                            </div>
+                                        </div><!-- /col -->
+                                    </div><!-- /row -->
+                                    <div class="row d-flex align-items-center">
+                                        <div class="col-xl-4 col-lg-4  col-md-2  col-sm-3 col-12 pr-0 pr-0 pt-6 d-flex justify-sm-content-end justify-content-center">
+                                            <div class="testimonial-avater position-relative">
+                                                <img src="{% static 'images/bg/client-avater.png' %}" alt="">
+                                                <div class="quote position-absolute">
+                                                    <span class="theme-bg white d-block text-center"><i class="fas fa-quote-left"></i></span>
+                                                </div>
+                                                <div class="rating testi-review d-flex align-items-center justify-content-center mt-15">
+                                                    <ul class="d-flex mr-2">
+                                                        <li>
+                                                            <span ><i class="fas fa-star"></i></span>
+                                                        </li>
+                                                        <li>
+                                                            <span ><i class="fas fa-star"></i></span>
+                                                        </li>
+                                                        <li>
+                                                            <span ><i class="fas fa-star"></i></span>
+                                                        </li>
+                                                        <li>
+                                                            <span ><i class="far fa-star"></i></span>
+                                                        </li>
+                                                        <li>
+                                                            <span ><i class="far fa-star"></i></span>
+                                                        </li>
+                                                    </ul>
+                                                    <span class="light-black-color5 d-inline-block pl-1"> (3.5)</span>
+                                                </div><!-- /rating -->
+                                            </div><!-- /testimonial-abater -->
+                                        </div><!-- /col -->
+                                        <div class="col-xl-8  col-lg-8  col-md-7  col-sm-9 col-12  pt-6">
+                                            <div class="testimonial-comment pt-20">
+                                                <p class="light-black-color7">There are many variations of passage Lorem Ipsum
+                                                    available, but the majority have suffered alteration in
+                                                    some form, by injected humour.</p>
+                                                <div class="testimonial-info d-sm-flex align-items-center pt-20">
+                                                    <h5 class="font600 light-black-color2 pr-10">Jennifer Lopaz</h5>
+                                                    <span class="theme-color">Sr. Authopedic</span>
+                                                </div>
+                                            </div>
+                                        </div><!-- /col -->
+                                    </div><!-- /row -->
+                            </div>
+                            </div><!-- /col -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- subscribe-area-end  -->
+
+        </main>
+        
+        <!-- ====== footer-area-start ============================================== -->
+        <footer> 
+            <div class="footer-area footer-bg pt-80">
+                <div class="footer-top">
+                    <div class="container">
+                        <div class="row d-flex border-b-gray1 pb-40">
+                            <div class="col-xxl-5 col-xl-5  col-lg-6  col-md-12  col-sm-12 col-12">
+                                <div class="row">
+                                    <div class="col-xl-6  col-lg-6  col-md-6  col-sm-6 col-12 ">
+                                        <div class="footer-widget pb-30">
+                                            <ul class="footer-account">
+                                                <li>
+                                                    <a href="#" class="position-relative d-inline-block">My Account</a>
+                                                </li>
+                                                <li>
+                                                    <a href="#" class="position-relative d-inline-block">Order Status</a>
+                                                </li>
+                                                <li>
+                                                    <a href="#" class="position-relative d-inline-block">Shipping</a>
+                                                </li>
+                                                <li>
+                                                    <a href="#" class="position-relative d-inline-block">Billing</a>
+                                                </li>
+                                                <li>
+                                                    <a href="#" class="position-relative d-inline-block">Returns & Exchanges</a>
+                                                </li>
+                                                <li>
+                                                    <a href="#" class="position-relative d-inline-block">International Shipments</a>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div><!-- /col -->
+                                    <div class="col-xl-6  col-lg-6  col-md-6  col-sm-6 col-12 pl-xl-0">
+                                        <div class="footer-widget pb-30">
+                                            <ul class="footer-account">
+                                                <li>
+                                                    <a href="#" class="position-relative d-inline-block">Customer Service</a>
+                                                </li>
+                                                <li>
+                                                    <a href="#" class="position-relative d-inline-block">Contact Us</a>
+                                                </li>
+                                                <li>
+                                                    <a href="#" class="position-relative d-inline-block">Accessibility</a>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div><!-- /col -->
+                                </div><!-- /row -->
+                            </div><!-- /col -->
+                            <div class="col-xxl-7 col-xl-7  col-lg-6  col-md-12  col-sm-12 col-12">
+                            <div class="row">   
+                                <div class="col-xl-6  col-lg-6  col-md-6  col-sm-6 col-12">
+                                    <div class="footer-widget f-adress pb-30 pr-60 ml--35">
+                                        <ul class="footer-address">
+                                            <li>
+                                                <a class="footer-phone" href="tell:+01500123994">
+                                                    <span><small class="first-num">+263</small></span>
+                                                    78 470 5842</a>
+                                            </li>
+                                            <li class="office-time pt-22 pb-20 gray-b-border1">
+                                                <span class="d-block mb-10">Monday - Friday: 9:00-20:00</span>
+                                                <span class="d-block mb-10">Saturday: 11:00 - 16:00</span>
+                                            </li>
+                                            <li class="footer-mail mt-28">
+                                                <span>Need help? <a href="#"><span class="__cf_email__" data-cfemail="066569687267657246637e676b766a632865696b">[email&#160;protected]</span></a></span>
+                                            </li>
+                                            
+                                        </ul>
+                                    </div>
+                                </div><!-- /col -->
+                                <div class="col-xl-6  col-lg-6  col-md-6  col-sm-6 col-12 pl-xl-0">
+                                    <div class="footer-widget pb-30 f-link ml--3">
+                                        <p class="font500">102 Robert Mugabe Eastgate Mall <br>
+                                            Harare Zimbabwe</p>
+                                            <div class="f-social mt-20">
+                                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                                <a href="#"><i class="fab fa-dribbble"></i></a>
+                                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                                <a href="#"><i class="fab fa-behance"></i></a>
+                                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                            </div>
+                                        <div class="copyright-text d-sm-flex justify-content-center align-items-center mt-50">
+                                            <p class="mb-0">© 2021  
+                                                    <a href="#" class="c-theme">Steapmeds</a>
+                                                    Medical. all rights reserved.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div><!-- /col -->
+                            </div><!-- /row -->
+                            </div><!-- /col -->
+                        </div><!-- /row -->
+                    </div><!-- /container -->
+                </div>
+                <div class="footer-bottom pt-25">
+                    <div class="container">
+                        <div class="row align-items-center justify-content-center">
+                                <!-- ====== service-area-start ========================================= -->
+                            <div class="col-xl-8  col-lg-8  col-md-12  col-sm-12 col-12">
+                                <div class="service-area">
+                                    <ul>
+                                        <li class="d-inline-block mr-50">
+                                            <div class="single-service d-flex align-items-center mb-25">
+                                                <div class="s-ser-icon mr-15">
+                                                    <span class="theme-color"><i class="fal fa-shipping-fast"></i></span>
+                                                </div>
+                                                <div class="s-ser-content">
+                                                    <p class="mb-0">30 Days To Money Back</p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li class="d-inline-block mr-50">
+                                            <div class="single-service d-flex align-items-center mb-25">
+                                                <div class="s-ser-icon mr-15">
+                                                    <span class="theme-color"><i class="fal fa-tram"></i></span>
+                                                </div>
+                                                <div class="s-ser-content">
+                                                    <p class="mb-0">30 Days To Money Back</p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li class="d-inline-block mr-50">
+                                            <div class="single-service d-flex align-items-center mb-25">
+                                                <div class="s-ser-icon mr-15">
+                                                    <span class="theme-color"><i class="fal fa-gift"></i></span>
+                                                </div>
+                                                <div class="s-ser-content">
+                                                    <p class="mb-0">Shipping in 24 Hours</p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div><!-- /col -->
+                            <div class="col-xl-4  col-lg-4  col-md-12  col-sm-12 pr-0 col-12 d-flex justify-content-lg-end">
+                                <div class="footer-widget f-payment pb-25">
+                                    <div class="footer-payment">
+                                        <img src="{% static 'images/footer/payment.png' %}" alt="">
+                                    </div>
+                                </div>
+                            </div><!-- /col -->
+                        </div><!-- /row -->
+                    </div><!-- /container -->
+                </div>
+            </div>
+        </footer>
+
+      <!-- back top -->
+        <div class="scroll-up" id="scroll">
+            <a href="#" class="theme-bg white d-block text-center position-fixed">
+                <span class="icon-chevrons-up"></span>
+            </a>
+        </div>
+
+
+        <!-- All js here -->
+        <script data-cfasync="false" src="{% static '../../../cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js' %}"></script><script src="{% static 'js/vendor/modernizr-3.5.0.min.js' %}"></script>
+        <script src="{% static 'js/vendor/jquery-3.6.0.min.js' %}"></script>
+        <script src="{% static 'js/popper.min.js' %}"></script>
+        <script src="{% static 'js/bootstrap.min.js' %}"></script>
+        <script src="{% static 'js/jquery.inputarrow.js' %}"></script>
+        <script src="{% static 'js/jquery.nice-select.min.js' %}"></script>
+        <script src="{% static 'js/jquery.elevateZoom-3.0.8.min.js' %}"></script>
+        <script src="{% static 'js/wow.min.js' %}"></script>
+        <script src="{% static 'js/jquery.fancybox.min.js' %}"></script>
+        <script src="{% static 'js/slick.min.js' %}"></script>
+        <script src="{% static 'js/jquery.meanmenu.min.js' %}"></script>
+        <script src="{% static 'js/wow.min.js' %}"></script>
+        <script src="{% static 'js/plugins.js' %}"></script>
+        <script src="{% static 'js/countdown.min.js' %}"></script>
+        <script src="{% static 'js/main.js' %}"></script>
+
+    </body>
+</html>
